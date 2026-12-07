@@ -6,7 +6,9 @@ __pycache__/
 .pytest_cache/
 .coverage
 htmlcov/
-*.sqlite3
-*.sqlite3-*
+# O db.sqlite3 versionado vai para a imagem (deploy somente leitura no Render).
+# Só os arquivos auxiliares do WAL ficam de fora.
+*.sqlite3-wal
+*.sqlite3-shm
 .env
 staticfiles/
